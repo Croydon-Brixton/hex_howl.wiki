@@ -15,6 +15,10 @@ Password:  h608tf8keo
 - https://medium.com/terra-money/survey-of-automated-market-making-algorithms-951f91ce727a
 - https://www.youtube.com/watch?v=-vqZwZPvGIg
 
+### Sharing things
+- PowerPoint: https://universityofcambridgecloud-my.sharepoint.com/:p:/g/personal/lls34_cam_ac_uk/EaRI26ZbmSdFrhnRmSDvCeoB4ckGoyXkQlQbufiHjmmT9w?e=3Zafuh
+- Geogebra: https://www.geogebra.org/graphing/z6tj7ghn
+
 # A few papers
 
 Reinforcement Learning with Unsupervised Auxiliary Tasks - DeepMind: 3D Maze
