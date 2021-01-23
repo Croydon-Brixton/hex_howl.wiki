@@ -7,8 +7,13 @@ Password:  h608tf8keo
 
 # Links
 
+### For Hex Cambridge
 - https://discord.com/channels/772379320722915338/801409502398119937
 - https://hackcambridge.com/dashboard/challenges
+
+### Cool sources on Market making
+- https://medium.com/terra-money/survey-of-automated-market-making-algorithms-951f91ce727a
+- https://www.youtube.com/watch?v=-vqZwZPvGIg
 
 # A few papers
 
